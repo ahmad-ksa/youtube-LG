@@ -1,0 +1,14 @@
+{
+  "id": "com.ahmadksa.youtubelg",
+  "version": "1.0.111",
+  "type": "web",
+  "title": "YouTube LG",
+  "appDescription": "مشغل يوتيوب بأعلى جودة بدون إعلانات (مثل SmartTube)",
+  "iconUri": "https://raw.githubusercontent.com/ahmad-ksa/youtube-LG/repo/icon.png",
+  "sourceUrl": "https://github.com/ahmad-ksa/youtube-LG",
+  "rootRequired": false,
+  "ipkUrl": "https://github.com/ahmad-ksa/youtube-LG/releases/download/v1.0.111/com.ahmadksa.youtubelg_1.0.111_all.ipk",
+  "ipkHash": {
+    "sha256": "3379e3e9ab56c1a96b05dcbcd9c2d11ad838d505f8e4edac7d66a43d0bae1a33"
+  }
+}
